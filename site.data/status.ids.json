@@ -1,0 +1,170 @@
+{
+    "Result": [
+        {
+            "PermitStatusId": "d760eef6-f113-f23a-5333-299726a0cf36",
+            "Name": "Abandonment",
+            "Description": "To be used for Encroachment easement Abandonment"
+        },
+        {
+            "PermitStatusId": "56567EE4-CF2D-426D-8D5C-C11B2871E261",
+            "Name": "ACTIVE",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "91edaf28-55f2-4309-8f97-8f569a0c9de0",
+            "Name": "Additional Information Required",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "802F7D6C-8791-4A80-B7E0-241EEF23BF7A",
+            "Name": "Annexed",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "D8DCC9D8-CE0C-4403-A203-87E3531ED829",
+            "Name": "Application Rejected",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "6532652D-0B69-4742-8E34-D9936645FC7A",
+            "Name": "APPROVED PENDING PAYMENT",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "334B4ABE-79B5-47D1-858A-C5167BEAFEB0",
+            "Name": "APPROVED WITH CONDITIONS",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "561eb9ee-53c5-41c0-b324-399e35a758d8",
+            "Name": "CO/COC in process",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "29bf8d59-a003-4546-81f5-a2c2ac7c2a21",
+            "Name": "CO/COC pending corrections",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "42E3AF24-3BF0-4DEF-873D-057D3163BFB0",
+            "Name": "County Deferred Payment",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "6440596e-b6f9-4c6d-a3e3-f33dd51efec0",
+            "Name": "Demolitions - Building Services",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "324A74B3-771F-4502-8340-4F72A54C81AB",
+            "Name": "Expired",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "42C989A1-8FB8-4CF6-BE04-53D31E2CB372",
+            "Name": "Finaled",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "f5f6329b-8f9a-4eaa-9f78-fb2bffef11d8",
+            "Name": "Finaled - CO/COC Complete",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "e205774c-ce5c-4edd-a54e-15f636274535",
+            "Name": "Finaled - CO/COC sent to Hollywood",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "e8209941-020f-4783-a45a-a3368bd61c5a",
+            "Name": "Finaled Demolition - Building Services",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "83B33C66-E12F-4A11-97AC-27794D26E172",
+            "Name": "Historical Closeout",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "49d74f4a-f21a-4c27-8e72-20c27a5fbe15",
+            "Name": "Hold",
+            "Description": "Place Permit on hold due to update or changes"
+        },
+        {
+            "PermitStatusId": "2a62d610-93d0-85f3-8a9d-bb639ab29112",
+            "Name": "Hold for Zoning",
+            "Description": "Holding until approved Zoning Permit is issued"
+        },
+        {
+            "PermitStatusId": "0F50BDA0-EC85-4626-9687-B152962F1CD2",
+            "Name": "Hollywood Deferred Payment",
+            "Description": "Permits paid for at the Town of Hollywood"
+        },
+        {
+            "PermitStatusId": "1BEEEBA6-4923-4FF6-A5BA-50407CCCAC4E",
+            "Name": "Inactive",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "9987b41b-e48b-50b8-d838-9f8bcd6ab67f",
+            "Name": "LCP",
+            "Description": "Stormwater SFR permits in an LCP."
+        },
+        {
+            "PermitStatusId": "87B6E36B-A5EE-4B4B-A758-43685523BD8A",
+            "Name": "NONE",
+            "Description": "IMPORTED-NONE"
+        },
+        {
+            "PermitStatusId": "00B3CD70-F7BC-41D9-80D0-B724508E2C42",
+            "Name": "Online Submission",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "159ccdc3-9dbc-a866-cab7-ad91cf0129f9",
+            "Name": "Pending",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "4e999e1e-fbe4-f5f1-7668-5ae11d4b24e8",
+            "Name": "Pending Corrections",
+            "Description": "Permit is awaiting on applicant for corrections"
+        },
+        {
+            "PermitStatusId": "D630FEC5-94E4-4696-BEC5-4711A8FC7572",
+            "Name": "REVOKED",
+            "Description": "PERMIT APPROVAL REVOKED"
+        },
+        {
+            "PermitStatusId": "359C2038-9DB0-49A9-8BB7-7AA3B29940AD",
+            "Name": "Stop Work Order",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "8ba31d0e-04d8-45bb-885d-c4550e79beb7",
+            "Name": "SW Post Construction",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "112AC6A5-44BC-446A-8B4D-1A154937D901",
+            "Name": "Temp CO",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "692F9F1A-C06F-4EF9-AC19-D45295758F67",
+            "Name": "Under Review",
+            "Description": ""
+        },
+        {
+            "PermitStatusId": "16CADBF7-748E-4137-A352-9C46E8A6B91E",
+            "Name": "Void",
+            "Description": ""
+        }
+    ],
+    "Success": true,
+    "ErrorMessage": "",
+    "ValidationErrorMessage": "",
+    "ConcurrencyErrorMessage": "",
+    "StatusCode": 200,
+    "BrokenRules": []
+}

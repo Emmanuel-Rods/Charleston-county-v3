@@ -1,26 +1,20 @@
-const base = "https://wakecountync-energovpub.tylerhost.net/apps"; // No trailing slash
+const base = "https://eplweb.charlestoncounty.gov/energov_prod"; // No trailing slash
 
 const dateOffset = 1; // 1 = yesterday
 
 // statuses that need to pulled using daily.js
-const requiredStatuses = [
-  "Issued",
-  "In Review",
-  "On Hold",
-  "Pending Approval",
-  "Submitted",
-];
+const requiredStatuses = ["ACTIVE"];
 
 // permit types
 const requiredSecondaryData = [
-  "Residential - New One- and Two-Family Dwelling",
-  "Commercial New Multi Family",
-  "Commercial New Building or Addition",
-  "Residential Addition",
+  "Multi-Family Building Permit",
+  "New Residential Home Permit",
+  "New Commercial Permit",
+  "Addition Residential Permit",
 ];
 
 //status that need be updated
-const updateStatuses = ["Issued"];
+const updateStatuses = ["ACTIVE"];
 
 // exports
 module.exports = {
