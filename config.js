@@ -1,9 +1,9 @@
 const base = "https://eplweb.charlestoncounty.gov/energov_prod"; // No trailing slash
 
-const dateOffset = 1; // 1 = yesterday
+const dateOffset = 2; // 1 = yesterday
 
 // statuses that need to pulled using daily.js
-const requiredStatuses = ["ACTIVE"];
+const requiredStatuses = ["ACTIVE", "Finaled - CO/COC Complete"];
 
 // permit types
 const requiredSecondaryData = [
